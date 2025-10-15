@@ -1,0 +1,4 @@
+/* small custom styles */
+body { background: #f8f9fa; }
+.view { min-height: 320px; }
+.table thead th { vertical-align: middle; }
